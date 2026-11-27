@@ -1,4 +1,4 @@
-const CACHE='kstolu-270f39b6841429';
+const CACHE='kstolu-596d4d57f69825';
 const FILES=["./app.js", "./assets/blini.webp", "./assets/icon-192.png", "./assets/icon-512.png", "./assets/pasta.webp", "./assets/pel.webp", "./assets/shak.webp", "./cook.js", "./icons.js", "./index.html", "./manifest.webmanifest", "./model.js", "./products.js", "./recipes.js", "./storage.js", "./style.css", "./sync.js", "./ui.js"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
